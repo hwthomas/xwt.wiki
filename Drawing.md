@@ -48,9 +48,9 @@ Text is drawn by creating a `TextLayout` which retains state variables such as `
 
 Transforms are a way of setting up a relation between two coordinate systems. The device-space coordinate system is tied to the display surface, and is fixed.  The user-space coordinate system matches that space by default, (ie, when the Context is first created) but can be changed to allow Rotation, Translation, and Scaling of those coordinates.  The current transform is tracked by the Current Transformation Matrix (CTM), part of the Context state, which is used, at the point of drawing, to convert from user-space coordinates to device coordinates:
 
-    ctx.Translate (10, 20);		// Translate x by 10 and y by 20
-    ctx.Rotate (90);			// Rotate by 90 degrees
-    ctx.Rectangle (5, 0, 20, 10);	// Draw rectangle of width 20 and height 10 at x=5, y=0
+    ctx.Translate (10, 20);             // Translate x by 10 and y by 20
+    ctx.Rotate (90);                    // Rotate by 90 degrees
+    ctx.Rectangle (5, 0, 20, 10);       // Draw rectangle of width 20 and height 10 at x=5, y=0
     ctx.Stroke ();
 
 Deciding which transforms to apply, and in what order, may be viewed from a 'top-down' or 'bottom-up' perspective, although the end result is, of course, the same.
