@@ -5,7 +5,7 @@ This is a list of documents that explain how XWT works:
 * [[Overview]]
 * [[Layout Model]]
 * [[Images]]
-* [[Drag and Drop]]
+* [[Drag & Drop]]
 * [[Drawing]]
 * [[Vbox and Hbox]]
 * [[Contributing]]
